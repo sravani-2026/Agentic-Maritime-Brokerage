@@ -1,0 +1,701 @@
+route_id,origin,destination,cargo_type,service_level,distance_nm,transit_days,transshipments,base_freight_usd
+R001,Mundra,Hong Kong,Bulk Cargo,Standard,2572,10,0,1170.54
+R002,Mundra,Hong Kong,Refrigerated Cargo,Alternative,3244,16,1,1264.91
+R003,Tokyo,Antwerp-Bruges,Refrigerated Cargo,Express,5189,21,0,2061.53
+R004,Tokyo,Antwerp-Bruges,Automotive,Alternative,5847,28,1,2190.29
+R005,Tokyo,Antwerp-Bruges,Refrigerated Cargo,Alternative,5889,28,1,2180.44
+R006,Tokyo,Antwerp-Bruges,Bulk Cargo,Alternative,5999,27,1,2280.74
+R007,Tuticorin,Ningbo-Zhoushan,Dangerous Goods,Standard,2791,11,0,1316.24
+R008,Tuticorin,Ningbo-Zhoushan,Automotive,Alternative,3058,15,2,1174.4
+R009,Tuticorin,Ningbo-Zhoushan,Bulk Cargo,Alternative,3343,15,1,1383.55
+R010,Shanghai,Busan,General Cargo,Standard,457,2,0,471.7
+R011,Shanghai,Busan,Dangerous Goods,Alternative,505,3,2,572.9
+R012,Shanghai,Busan,Automotive,Alternative,571,4,1,540.28
+R013,Kolkata,Nhava Sheva,Bulk Cargo,Express,935,4,0,698.07
+R014,Kolkata,Nhava Sheva,Automotive,Alternative,1147,6,1,752.98
+R015,Kandla,Nhava Sheva,Bulk Cargo,Express,297,2,0,543.36
+R016,Kaohsiung,Kolkata,Bulk Cargo,Express,1796,8,0,963.82
+R017,Kaohsiung,Kolkata,Automotive,Alternative,2077,11,2,951.22
+R018,Kochi,Tuticorin,General Cargo,Standard,250,2,0,594.98
+R019,Kochi,Tuticorin,Dangerous Goods,Alternative,250,2,1,581.3
+R020,Kochi,Tuticorin,Electronics,Alternative,250,2,1,524.57
+R021,Shanghai,Hamburg,Refrigerated Cargo,Express,4872,20,0,2014.48
+R022,Shanghai,Hamburg,Bulk Cargo,Alternative,5660,26,1,2442.3
+R023,Shanghai,Hamburg,Automotive,Alternative,5457,26,1,2022.42
+R024,Shanghai,Hamburg,Electronics,Alternative,5308,23,1,2066.99
+R025,Rotterdam,Ningbo-Zhoushan,Refrigerated Cargo,Express,4939,20,0,2016.94
+R026,Rotterdam,Ningbo-Zhoushan,Electronics,Alternative,5381,25,1,2067.43
+R027,Rotterdam,Ningbo-Zhoushan,Electronics,Alternative,5830,27,1,2365.91
+R028,Mundra,Guangzhou,Dangerous Goods,Express,2500,9,0,1105.97
+R029,Singapore,Los Angeles,Bulk Cargo,Express,7934,31,0,2784.67
+R030,Singapore,Los Angeles,Electronics,Alternative,9817,43,1,3466.05
+R031,Singapore,Los Angeles,Automotive,Alternative,8293,37,2,2753.33
+R032,Los Angeles,Jebel Ali,Automotive,Standard,7665,32,0,3037.29
+R033,Los Angeles,Jebel Ali,Electronics,Alternative,9248,42,1,3352.23
+R034,Los Angeles,Jebel Ali,Automotive,Alternative,9037,42,1,3455.38
+R035,Shenzhen,Busan,Refrigerated Cargo,Express,1089,4,0,826.94
+R036,Shenzhen,Busan,Refrigerated Cargo,Alternative,1220,7,1,764.01
+R037,Kochi,Chennai,Bulk Cargo,Express,319,2,0,499.1
+R038,Kochi,Chennai,Refrigerated Cargo,Alternative,387,3,1,648.25
+R039,Kochi,Chennai,Automotive,Alternative,400,3,2,384.31
+R040,Jebel Ali,Busan,Bulk Cargo,Standard,3910,16,0,1665.09
+R041,Jebel Ali,Busan,Automotive,Alternative,4210,19,1,1852.23
+R042,Jebel Ali,Busan,Refrigerated Cargo,Alternative,4313,20,1,1765.0
+R043,Jebel Ali,Busan,Automotive,Alternative,4217,21,1,1626.22
+R044,Nhava Sheva,Kandla,General Cargo,Standard,304,2,0,542.88
+R045,Nhava Sheva,Kandla,Automotive,Alternative,378,3,1,636.91
+R046,Nhava Sheva,Kandla,Automotive,Alternative,370,3,2,384.36
+R047,Nhava Sheva,Kandla,Refrigerated Cargo,Alternative,343,3,1,550.7
+R048,Ningbo-Zhoushan,Rotterdam,Bulk Cargo,Express,4914,19,0,2194.53
+R049,Ningbo-Zhoushan,Rotterdam,Dangerous Goods,Alternative,6067,28,2,2315.68
+R050,Nhava Sheva,Guangzhou,Refrigerated Cargo,Standard,2406,10,0,1183.13
+R051,Nhava Sheva,Guangzhou,Bulk Cargo,Alternative,2773,13,1,1297.51
+R052,Nhava Sheva,Guangzhou,General Cargo,Alternative,2921,15,1,1388.68
+R053,Nhava Sheva,Guangzhou,General Cargo,Alternative,2926,13,1,1273.2
+R054,Shanghai,Tokyo,Refrigerated Cargo,Standard,963,4,0,717.83
+R055,Jebel Ali,Mundra,Automotive,Standard,836,3,0,538.47
+R056,Shanghai,Nhava Sheva,Bulk Cargo,Standard,2876,11,0,1444.29
+R057,Shanghai,Nhava Sheva,Bulk Cargo,Alternative,3239,14,1,1353.61
+R058,Long Beach,Busan,Automotive,Standard,5363,23,0,1749.84
+R059,Long Beach,Busan,Bulk Cargo,Alternative,5708,27,1,2238.69
+R060,Long Beach,Busan,Dangerous Goods,Alternative,6290,29,1,2375.65
+R061,Yokohama,Kolkata,General Cargo,Standard,2844,12,0,1348.49
+R062,Yokohama,Kolkata,Dangerous Goods,Alternative,3479,16,1,1463.59
+R063,Yokohama,Kolkata,Electronics,Alternative,3608,16,1,1375.28
+R064,Kolkata,Busan,Automotive,Express,2363,10,0,1153.49
+R065,Kolkata,Busan,Refrigerated Cargo,Alternative,2499,13,1,1216.24
+R066,Kolkata,Busan,Automotive,Alternative,2957,14,2,1222.06
+R067,Tuticorin,Guangzhou,Electronics,Express,2227,8,0,1093.34
+R068,Tuticorin,Guangzhou,Refrigerated Cargo,Alternative,2493,13,1,1338.71
+R069,Tuticorin,Guangzhou,Bulk Cargo,Alternative,2712,13,1,1315.16
+R070,Kaohsiung,Ningbo-Zhoushan,General Cargo,Standard,453,2,0,506.84
+R071,Kaohsiung,Ningbo-Zhoushan,Electronics,Alternative,542,3,1,716.0
+R072,Kaohsiung,Ningbo-Zhoushan,General Cargo,Alternative,504,3,1,485.12
+R073,Hamburg,Visakhapatnam,Refrigerated Cargo,Standard,4174,16,0,1612.34
+R074,Hamburg,Visakhapatnam,General Cargo,Alternative,4703,22,1,1747.29
+R075,Hamburg,Visakhapatnam,Bulk Cargo,Alternative,4610,21,1,1859.64
+R076,Hamburg,Visakhapatnam,Automotive,Alternative,4325,21,1,1495.66
+R077,Visakhapatnam,Long Beach,Electronics,Standard,7822,30,0,2576.85
+R078,Visakhapatnam,Long Beach,Dangerous Goods,Alternative,8310,39,2,3034.71
+R079,Visakhapatnam,Long Beach,Refrigerated Cargo,Alternative,8790,37,2,2911.18
+R080,Visakhapatnam,Long Beach,Refrigerated Cargo,Alternative,8848,41,1,2932.21
+R081,Kolkata,Visakhapatnam,General Cargo,Express,407,2,0,579.88
+R082,Kolkata,Visakhapatnam,Refrigerated Cargo,Alternative,478,3,1,555.95
+R083,Kolkata,Visakhapatnam,Dangerous Goods,Alternative,507,3,1,546.0
+R084,Kolkata,Visakhapatnam,General Cargo,Alternative,485,3,1,607.11
+R085,Nhava Sheva,Hamburg,Electronics,Standard,3561,14,0,1300.58
+R086,Nhava Sheva,Hamburg,Automotive,Alternative,3973,18,2,1760.49
+R087,Nhava Sheva,Hamburg,Dangerous Goods,Alternative,4607,22,2,1909.0
+R088,Rotterdam,Tokyo,Automotive,Express,5100,19,0,1875.71
+R089,Rotterdam,Tokyo,Refrigerated Cargo,Alternative,5526,24,2,1931.91
+R090,Long Beach,Shanghai,Refrigerated Cargo,Express,5672,24,0,2305.53
+R091,Long Beach,Shanghai,Bulk Cargo,Alternative,6725,33,2,2425.9
+R092,Long Beach,Shanghai,Bulk Cargo,Alternative,6353,29,2,2050.96
+R093,Ningbo-Zhoushan,Tuticorin,General Cargo,Express,2920,11,0,1182.21
+R094,Ningbo-Zhoushan,Tuticorin,Automotive,Alternative,3634,17,2,1383.42
+R095,Ningbo-Zhoushan,Tuticorin,Refrigerated Cargo,Alternative,3248,16,1,1328.13
+R096,Ningbo-Zhoushan,Tuticorin,Refrigerated Cargo,Alternative,3196,15,2,1393.61
+R097,Kochi,Ningbo-Zhoushan,Automotive,Standard,2867,12,0,1157.42
+R098,Kochi,Ningbo-Zhoushan,Automotive,Alternative,3483,17,1,1511.98
+R099,Kochi,Ningbo-Zhoushan,Dangerous Goods,Alternative,3570,17,1,1642.69
+R100,Long Beach,Visakhapatnam,Automotive,Standard,7769,31,0,2653.18
+R101,Rotterdam,Yokohama,Electronics,Standard,5164,22,0,2013.68
+R102,Rotterdam,Yokohama,Electronics,Alternative,5825,27,1,2264.43
+R103,Rotterdam,Yokohama,Bulk Cargo,Alternative,6269,27,2,2156.62
+R104,Rotterdam,Yokohama,Automotive,Alternative,6448,30,1,2119.97
+R105,Los Angeles,Hong Kong,Automotive,Standard,6672,27,0,2637.98
+R106,Los Angeles,Hong Kong,Electronics,Alternative,7172,34,1,2487.34
+R107,Los Angeles,Hong Kong,Bulk Cargo,Alternative,7508,35,1,2667.07
+R108,Los Angeles,Hong Kong,Electronics,Alternative,8022,38,1,2589.42
+R109,Kaohsiung,Antwerp-Bruges,Refrigerated Cargo,Standard,5466,22,0,1798.69
+R110,Tuticorin,Kandla,Electronics,Express,992,4,0,603.06
+R111,Tuticorin,Kandla,Electronics,Alternative,1249,6,1,734.08
+R112,Hamburg,Yokohama,Dangerous Goods,Standard,4974,18,0,2168.83
+R113,Hamburg,Yokohama,Automotive,Alternative,6178,26,1,2456.53
+R114,Hamburg,Yokohama,Electronics,Alternative,5802,25,2,1925.49
+R115,Hamburg,Yokohama,Electronics,Alternative,6352,29,2,2100.91
+R116,Shenzhen,Port Klang,Refrigerated Cargo,Standard,1389,5,0,839.35
+R117,Shenzhen,Port Klang,General Cargo,Alternative,1694,9,1,991.13
+R118,Long Beach,Hong Kong,Refrigerated Cargo,Express,6302,25,0,2259.48
+R119,Shenzhen,Yokohama,Automotive,Standard,1589,6,0,948.3
+R120,Shenzhen,Yokohama,Bulk Cargo,Alternative,1671,8,1,858.41
+R121,Shenzhen,Yokohama,Automotive,Alternative,1796,9,1,1015.54
+R122,Shenzhen,Yokohama,Bulk Cargo,Alternative,1713,9,1,862.58
+R123,Tuticorin,Singapore,Automotive,Express,1695,7,0,769.73
+R124,Antwerp-Bruges,Kochi,Automotive,Express,4276,16,0,1907.05
+R125,Antwerp-Bruges,Kochi,Refrigerated Cargo,Alternative,5136,24,2,1843.96
+R126,Antwerp-Bruges,Kochi,Refrigerated Cargo,Alternative,5491,26,1,1897.49
+R127,Yokohama,Shenzhen,Refrigerated Cargo,Express,1623,7,0,905.84
+R128,Yokohama,Shenzhen,Electronics,Alternative,1920,10,1,1078.54
+R129,Kaohsiung,Singapore,Automotive,Express,1608,7,0,940.37
+R130,Kaohsiung,Singapore,Refrigerated Cargo,Alternative,1760,9,2,995.44
+R131,Kaohsiung,Singapore,Electronics,Alternative,1899,9,1,984.15
+R132,Port Klang,Kolkata,Dangerous Goods,Express,1451,6,0,848.95
+R133,Port Klang,Kolkata,Dangerous Goods,Alternative,1681,9,2,858.82
+R134,Port Klang,Kolkata,Bulk Cargo,Alternative,1771,8,1,950.98
+R135,Port Klang,Kolkata,Refrigerated Cargo,Alternative,1828,9,1,1115.1
+R136,Jebel Ali,Hamburg,Refrigerated Cargo,Express,2766,11,0,1218.74
+R137,Shenzhen,Hamburg,Automotive,Express,4878,18,0,1967.98
+R138,Shenzhen,Hamburg,Dangerous Goods,Alternative,5326,25,1,1951.58
+R139,Shenzhen,Hamburg,Automotive,Alternative,5422,26,1,2155.11
+R140,Shenzhen,Hamburg,Dangerous Goods,Alternative,6126,29,1,2373.28
+R141,Singapore,Chennai,Refrigerated Cargo,Express,1646,7,0,992.58
+R142,Singapore,Chennai,Refrigerated Cargo,Alternative,1776,9,1,907.16
+R143,Nhava Sheva,Kolkata,Refrigerated Cargo,Express,916,4,0,770.91
+R144,Nhava Sheva,Kolkata,General Cargo,Alternative,1047,6,2,801.97
+R145,Nhava Sheva,Kolkata,Bulk Cargo,Alternative,989,5,1,752.21
+R146,Chennai,Shenzhen,Refrigerated Cargo,Standard,2113,9,0,969.73
+R147,Chennai,Shenzhen,Electronics,Alternative,2411,12,1,1079.65
+R148,Chennai,Shenzhen,Electronics,Alternative,2619,12,1,1398.1
+R149,Chennai,Shenzhen,General Cargo,Alternative,2263,11,2,1144.35
+R150,Hamburg,Hong Kong,General Cargo,Standard,4990,20,0,1844.44
+R151,Hamburg,Hong Kong,Bulk Cargo,Alternative,6179,26,2,2316.31
+R152,Hamburg,Hong Kong,Automotive,Alternative,5511,26,1,2090.37
+R153,Hamburg,Hong Kong,Dangerous Goods,Alternative,5836,28,2,2264.42
+R154,Kolkata,Antwerp-Bruges,Automotive,Express,4214,16,0,1537.33
+R155,Kolkata,Antwerp-Bruges,Dangerous Goods,Alternative,4674,20,2,1889.64
+R156,Kolkata,Antwerp-Bruges,Refrigerated Cargo,Alternative,4601,21,1,1598.99
+R157,Kolkata,Antwerp-Bruges,General Cargo,Alternative,4918,21,1,1793.01
+R158,Port Klang,Long Beach,Bulk Cargo,Express,7776,33,0,2534.68
+R159,Tuticorin,Hamburg,Bulk Cargo,Express,4253,16,0,1834.86
+R160,Tuticorin,Hamburg,Refrigerated Cargo,Alternative,4565,21,1,1856.0
+R161,Shenzhen,Kandla,Refrigerated Cargo,Standard,2429,10,0,1252.13
+R162,Shenzhen,Kandla,Dangerous Goods,Alternative,2927,14,1,1439.35
+R163,Shenzhen,Kandla,Dangerous Goods,Alternative,2642,13,1,1165.31
+R164,Shenzhen,Kandla,General Cargo,Alternative,2908,13,2,1440.62
+R165,Kolkata,Rotterdam,General Cargo,Standard,4368,17,0,1774.13
+R166,Hamburg,Kolkata,Refrigerated Cargo,Standard,3966,16,0,1473.24
+R167,Hamburg,Kolkata,Electronics,Alternative,4547,21,1,1793.04
+R168,Hamburg,Kolkata,Electronics,Alternative,5109,22,1,2205.5
+R169,Hamburg,Kolkata,Refrigerated Cargo,Alternative,4550,21,2,1794.17
+R170,Shenzhen,Jebel Ali,General Cargo,Express,3285,12,0,1325.04
+R171,Shenzhen,Jebel Ali,Automotive,Alternative,3965,18,2,1823.83
+R172,Shenzhen,Jebel Ali,Bulk Cargo,Alternative,3655,17,1,1469.18
+R173,Shenzhen,Jebel Ali,Bulk Cargo,Alternative,3593,16,2,1574.27
+R174,Kandla,Hamburg,Electronics,Standard,3338,13,0,1308.92
+R175,Ningbo-Zhoushan,Kaohsiung,Bulk Cargo,Express,469,2,0,420.1
+R176,Ningbo-Zhoushan,Kaohsiung,Electronics,Alternative,516,3,2,689.94
+R177,Tokyo,Kolkata,Dangerous Goods,Express,2873,12,0,1404.43
+R178,Tokyo,Kolkata,Automotive,Alternative,3412,17,1,1327.43
+R179,Tokyo,Kolkata,Refrigerated Cargo,Alternative,3475,17,2,1370.01
+R180,Singapore,Visakhapatnam,Automotive,Express,1586,6,0,1007.25
+R181,Kandla,Tuticorin,Dangerous Goods,Express,1022,4,0,633.01
+R182,Kandla,Tuticorin,Automotive,Alternative,1124,6,1,676.48
+R183,Kandla,Tuticorin,Bulk Cargo,Alternative,1260,6,2,822.1
+R184,Yokohama,Visakhapatnam,Electronics,Standard,3169,13,0,1225.54
+R185,Guangzhou,Hamburg,General Cargo,Express,4845,19,0,1830.42
+R186,Guangzhou,Hamburg,Bulk Cargo,Alternative,5595,26,1,2127.94
+R187,Mundra,Chennai,Refrigerated Cargo,Express,868,4,0,662.04
+R188,Shanghai,Yokohama,Bulk Cargo,Standard,993,4,0,632.17
+R189,Jebel Ali,Tokyo,General Cargo,Express,4511,17,0,1966.17
+R190,Long Beach,Ningbo-Zhoushan,Refrigerated Cargo,Standard,5692,23,0,2124.49
+R191,Jebel Ali,Guangzhou,Refrigerated Cargo,Express,3357,14,0,1554.02
+R192,Visakhapatnam,Hong Kong,Bulk Cargo,Express,1791,8,0,994.36
+R193,Visakhapatnam,Hong Kong,Automotive,Alternative,2207,11,1,1138.39
+R194,Rotterdam,Los Angeles,Electronics,Standard,5031,21,0,1879.48
+R195,Guangzhou,Kolkata,Refrigerated Cargo,Standard,1416,5,0,872.86
+R196,Guangzhou,Kolkata,Electronics,Alternative,1580,8,1,805.02
+R197,Guangzhou,Kolkata,Bulk Cargo,Alternative,1497,7,2,879.29
+R198,Guangzhou,Kolkata,Dangerous Goods,Alternative,1546,8,2,975.36
+R199,Kandla,Shenzhen,Refrigerated Cargo,Standard,2514,11,0,1059.72
+R200,Kandla,Shenzhen,Electronics,Alternative,2704,14,2,1261.38
+R201,Kandla,Shenzhen,Dangerous Goods,Alternative,3081,15,1,1407.34
+R202,Kandla,Kolkata,General Cargo,Express,1034,4,0,629.23
+R203,Kandla,Kolkata,Bulk Cargo,Alternative,1131,6,2,737.45
+R204,Kandla,Kolkata,General Cargo,Alternative,1132,6,2,760.51
+R205,Kandla,Kolkata,General Cargo,Alternative,1114,6,1,694.0
+R206,Mundra,Singapore,Refrigerated Cargo,Standard,2423,10,0,1204.2
+R207,Mundra,Singapore,General Cargo,Alternative,2752,13,1,1272.91
+R208,Mundra,Singapore,Dangerous Goods,Alternative,2719,13,1,1423.39
+R209,Port Klang,Singapore,Automotive,Express,250,2,0,600.48
+R210,Port Klang,Singapore,Dangerous Goods,Alternative,250,2,2,577.91
+R211,Los Angeles,Kochi,General Cargo,Standard,8542,34,0,2926.1
+R212,Los Angeles,Kochi,General Cargo,Alternative,10600,49,1,3675.56
+R213,Los Angeles,Kochi,Electronics,Alternative,9598,42,1,3688.78
+R214,Los Angeles,Kochi,General Cargo,Alternative,10273,47,1,3963.68
+R215,Visakhapatnam,Port Klang,Electronics,Standard,1389,6,0,870.04
+R216,Visakhapatnam,Port Klang,General Cargo,Alternative,1740,9,1,1011.86
+R217,Visakhapatnam,Port Klang,General Cargo,Alternative,1662,8,1,978.19
+R218,Visakhapatnam,Port Klang,Bulk Cargo,Alternative,1751,8,1,1125.88
+R219,Mundra,Nhava Sheva,Bulk Cargo,Standard,298,2,0,519.57
+R220,Tokyo,Guangzhou,Automotive,Standard,1628,6,0,1037.73
+R221,Tokyo,Guangzhou,Automotive,Alternative,1839,9,2,844.89
+R222,Hong Kong,Visakhapatnam,Dangerous Goods,Standard,1842,7,0,947.07
+R223,Hong Kong,Visakhapatnam,Automotive,Alternative,2244,11,1,1175.09
+R224,Los Angeles,Port Klang,Electronics,Express,7777,30,0,2978.52
+R225,Los Angeles,Port Klang,Refrigerated Cargo,Alternative,9264,39,1,3177.36
+R226,Los Angeles,Port Klang,General Cargo,Alternative,8625,40,2,3059.97
+R227,Los Angeles,Port Klang,Refrigerated Cargo,Alternative,10039,43,1,3316.51
+R228,Yokohama,Kaohsiung,Automotive,Express,1337,6,0,795.85
+R229,Yokohama,Kaohsiung,Electronics,Alternative,1467,7,1,808.67
+R230,Shanghai,Long Beach,Refrigerated Cargo,Express,5820,23,0,2155.97
+R231,Shanghai,Long Beach,Dangerous Goods,Alternative,7337,32,1,2513.69
+R232,Shanghai,Long Beach,Automotive,Alternative,6120,30,2,2275.78
+R233,Shanghai,Long Beach,Electronics,Alternative,6545,30,1,2294.92
+R234,Singapore,Nhava Sheva,Automotive,Express,2135,9,0,1163.4
+R235,Tuticorin,Los Angeles,Dangerous Goods,Express,8173,34,0,2769.64
+R236,Guangzhou,Tokyo,Dangerous Goods,Standard,1656,7,0,789.14
+R237,Kaohsiung,Kochi,General Cargo,Standard,2787,11,0,1275.32
+R238,Ningbo-Zhoushan,Yokohama,Automotive,Standard,961,4,0,660.99
+R239,Ningbo-Zhoushan,Yokohama,General Cargo,Alternative,1180,7,2,627.78
+R240,Ningbo-Zhoushan,Yokohama,Bulk Cargo,Alternative,1128,6,1,869.5
+R241,Kaohsiung,Jebel Ali,General Cargo,Express,3722,16,0,1311.72
+R242,Kaohsiung,Jebel Ali,Electronics,Alternative,3998,18,2,1667.13
+R243,Mundra,Kandla,General Cargo,Express,250,2,0,530.93
+R244,Kandla,Tokyo,Refrigerated Cargo,Standard,3792,16,0,1503.51
+R245,Kandla,Tokyo,Dangerous Goods,Alternative,4424,21,1,1686.94
+R246,Kandla,Tokyo,Dangerous Goods,Alternative,4627,23,2,2083.14
+R247,Chennai,Mundra,General Cargo,Standard,846,4,0,673.63
+R248,Chennai,Mundra,General Cargo,Alternative,1039,6,1,581.38
+R249,Chennai,Mundra,Refrigerated Cargo,Alternative,1095,6,2,854.83
+R250,Chennai,Mundra,General Cargo,Alternative,935,5,1,761.16
+R251,Visakhapatnam,Kaohsiung,Bulk Cargo,Express,2149,9,0,1155.94
+R252,Visakhapatnam,Kaohsiung,General Cargo,Alternative,2645,12,1,1296.68
+R253,Visakhapatnam,Kaohsiung,Refrigerated Cargo,Alternative,2657,13,2,1120.15
+R254,Visakhapatnam,Kaohsiung,Refrigerated Cargo,Alternative,2516,12,1,1051.16
+R255,Shanghai,Guangzhou,Bulk Cargo,Express,657,3,0,678.03
+R256,Shanghai,Guangzhou,General Cargo,Alternative,731,4,2,572.15
+R257,Shanghai,Guangzhou,Refrigerated Cargo,Alternative,721,4,1,513.76
+R258,Shanghai,Guangzhou,General Cargo,Alternative,774,4,2,488.97
+R259,Kochi,Singapore,Refrigerated Cargo,Standard,1782,7,0,842.58
+R260,Nhava Sheva,Kochi,Dangerous Goods,Express,602,2,0,733.94
+R261,Nhava Sheva,Kochi,Electronics,Alternative,693,4,2,534.18
+R262,Nhava Sheva,Kochi,Dangerous Goods,Alternative,630,4,1,668.12
+R263,Guangzhou,Los Angeles,Refrigerated Cargo,Express,6661,28,0,2464.65
+R264,Guangzhou,Los Angeles,Dangerous Goods,Alternative,7013,34,1,2492.66
+R265,Kolkata,Guangzhou,Refrigerated Cargo,Express,1410,6,0,1007.8
+R266,Hamburg,Tuticorin,Electronics,Express,4286,18,0,1561.73
+R267,Jebel Ali,Los Angeles,Dangerous Goods,Express,7395,31,0,2673.58
+R268,Jebel Ali,Los Angeles,Electronics,Alternative,8506,38,1,3161.53
+R269,Jebel Ali,Los Angeles,Bulk Cargo,Alternative,9039,38,2,3433.55
+R270,Jebel Ali,Los Angeles,Electronics,Alternative,9241,39,2,3531.99
+R271,Jebel Ali,Yokohama,Automotive,Express,4338,17,0,1544.23
+R272,Jebel Ali,Yokohama,Dangerous Goods,Alternative,4723,22,2,1809.7
+R273,Jebel Ali,Yokohama,Automotive,Alternative,5208,25,1,2130.44
+R274,Hong Kong,Mundra,General Cargo,Standard,2572,11,0,1202.46
+R275,Busan,Shenzhen,General Cargo,Express,1150,4,0,656.38
+R276,Busan,Shenzhen,General Cargo,Alternative,1232,6,2,805.27
+R277,Busan,Shenzhen,Dangerous Goods,Alternative,1276,7,2,742.71
+R278,Busan,Shenzhen,General Cargo,Alternative,1201,7,1,830.88
+R279,Mundra,Hamburg,Automotive,Standard,3317,13,0,1484.02
+R280,Shenzhen,Tokyo,Refrigerated Cargo,Express,1563,6,0,741.66
+R281,Shenzhen,Tokyo,General Cargo,Alternative,1721,9,1,845.55
+R282,Shenzhen,Tokyo,Automotive,Alternative,1871,9,2,1116.03
+R283,Shenzhen,Tokyo,Electronics,Alternative,1913,10,1,833.13
+R284,Nhava Sheva,Tokyo,Bulk Cargo,Standard,3739,15,0,1325.13
+R285,Nhava Sheva,Tokyo,Refrigerated Cargo,Alternative,4638,22,1,1922.89
+R286,Nhava Sheva,Tokyo,Refrigerated Cargo,Alternative,4104,18,1,1764.21
+R287,Nhava Sheva,Tokyo,Automotive,Alternative,4453,20,2,1593.51
+R288,Long Beach,Port Klang,Dangerous Goods,Standard,8036,33,0,2771.38
+R289,Long Beach,Port Klang,General Cargo,Alternative,8521,37,1,2732.42
+R290,Tuticorin,Rotterdam,Electronics,Express,4492,17,0,1639.22
+R291,Kolkata,Ningbo-Zhoushan,Automotive,Standard,1913,8,0,879.67
+R292,Kolkata,Ningbo-Zhoushan,Dangerous Goods,Alternative,2023,10,1,923.37
+R293,Rotterdam,Hamburg,Dangerous Goods,Express,250,2,0,463.08
+R294,Singapore,Antwerp-Bruges,Electronics,Standard,5891,25,0,1941.32
+R295,Singapore,Antwerp-Bruges,Electronics,Alternative,6549,30,1,2520.98
+R296,Singapore,Antwerp-Bruges,Bulk Cargo,Alternative,6937,33,1,2632.83
+R297,Singapore,Antwerp-Bruges,General Cargo,Alternative,6901,30,1,2739.66
+R298,Hamburg,Antwerp-Bruges,Refrigerated Cargo,Standard,250,2,0,463.51
+R299,Hamburg,Antwerp-Bruges,General Cargo,Alternative,276,2,2,544.52
+R300,Hamburg,Antwerp-Bruges,Automotive,Alternative,273,2,1,580.89
+R301,Rotterdam,Kaohsiung,Bulk Cargo,Express,5383,22,0,2060.56
+R302,Rotterdam,Kaohsiung,Refrigerated Cargo,Alternative,6350,31,2,2295.02
+R303,Rotterdam,Kaohsiung,Dangerous Goods,Alternative,6876,30,2,2598.28
+R304,Rotterdam,Kaohsiung,Automotive,Alternative,6671,30,2,2307.28
+R305,Visakhapatnam,Yokohama,Automotive,Express,3231,12,0,1532.75
+R306,Visakhapatnam,Yokohama,Dangerous Goods,Alternative,3981,20,2,1712.8
+R307,Antwerp-Bruges,Port Klang,Refrigerated Cargo,Standard,5817,25,0,2150.16
+R308,Antwerp-Bruges,Port Klang,Automotive,Alternative,6896,33,1,2594.34
+R309,Antwerp-Bruges,Port Klang,Electronics,Alternative,6327,28,1,2384.09
+R310,Yokohama,Jebel Ali,Dangerous Goods,Express,4533,19,0,1676.34
+R311,Yokohama,Jebel Ali,Dangerous Goods,Alternative,4775,22,1,1826.89
+R312,Hamburg,Long Beach,Electronics,Standard,5173,20,0,2226.33
+R313,Kaohsiung,Tokyo,General Cargo,Express,1302,5,0,733.57
+R314,Kaohsiung,Tokyo,Dangerous Goods,Alternative,1479,8,2,721.13
+R315,Kaohsiung,Tokyo,General Cargo,Alternative,1451,7,1,868.74
+R316,Antwerp-Bruges,Ningbo-Zhoushan,General Cargo,Standard,5130,22,0,2116.64
+R317,Antwerp-Bruges,Ningbo-Zhoushan,Electronics,Alternative,5402,23,1,2044.26
+R318,Hong Kong,Tokyo,Refrigerated Cargo,Express,1570,7,0,796.62
+R319,Mundra,Jebel Ali,Automotive,Standard,816,3,0,554.42
+R320,Mundra,Jebel Ali,Refrigerated Cargo,Alternative,1000,6,1,695.84
+R321,Mundra,Jebel Ali,Electronics,Alternative,1052,6,1,692.67
+R322,Kandla,Los Angeles,Dangerous Goods,Express,7719,30,0,2756.89
+R323,Guangzhou,Chennai,Bulk Cargo,Express,2063,9,0,1126.98
+R324,Chennai,Hamburg,Refrigerated Cargo,Standard,4202,17,0,1693.17
+R325,Chennai,Hamburg,General Cargo,Alternative,4886,22,1,1808.76
+R326,Chennai,Hamburg,General Cargo,Alternative,5315,24,1,2123.45
+R327,Chennai,Hamburg,Bulk Cargo,Alternative,4571,22,1,1735.67
+R328,Kochi,Port Klang,General Cargo,Standard,1577,6,0,919.25
+R329,Busan,Tuticorin,Bulk Cargo,Express,3320,13,0,1453.49
+R330,Chennai,Singapore,General Cargo,Standard,1593,6,0,798.08
+R331,Chennai,Singapore,Electronics,Alternative,1815,9,2,1050.39
+R332,Kandla,Ningbo-Zhoushan,General Cargo,Express,2899,12,0,1221.88
+R333,Shanghai,Singapore,General Cargo,Express,2072,8,0,1017.25
+R334,Shanghai,Singapore,Automotive,Alternative,2281,11,2,1016.61
+R335,Singapore,Kolkata,Refrigerated Cargo,Express,1577,6,0,842.65
+R336,Singapore,Kolkata,General Cargo,Alternative,1812,9,1,961.04
+R337,Guangzhou,Rotterdam,Bulk Cargo,Standard,5118,21,0,1909.53
+R338,Guangzhou,Rotterdam,Electronics,Alternative,5555,27,1,2046.58
+R339,Guangzhou,Rotterdam,Automotive,Alternative,5370,24,1,1992.13
+R340,Guangzhou,Rotterdam,Electronics,Alternative,6478,30,1,2635.7
+R341,Port Klang,Los Angeles,Dangerous Goods,Standard,7813,31,0,2834.82
+R342,Port Klang,Los Angeles,General Cargo,Alternative,8964,41,2,2770.29
+R343,Port Klang,Los Angeles,Bulk Cargo,Alternative,10034,48,1,3799.52
+R344,Hong Kong,Long Beach,Refrigerated Cargo,Express,6334,25,0,2211.23
+R345,Hong Kong,Shenzhen,Refrigerated Cargo,Standard,250,2,0,557.92
+R346,Hong Kong,Shenzhen,Electronics,Alternative,250,2,1,340.99
+R347,Visakhapatnam,Chennai,Bulk Cargo,Express,339,2,0,442.26
+R348,Visakhapatnam,Chennai,Automotive,Alternative,419,3,2,664.08
+R349,Visakhapatnam,Chennai,Dangerous Goods,Alternative,428,3,1,644.73
+R350,Kandla,Antwerp-Bruges,Bulk Cargo,Express,3586,14,0,1488.32
+R351,Kandla,Antwerp-Bruges,General Cargo,Alternative,3827,17,1,1565.9
+R352,Kandla,Antwerp-Bruges,Electronics,Alternative,3958,19,1,1677.1
+R353,Kandla,Antwerp-Bruges,Refrigerated Cargo,Alternative,4091,18,1,1646.6
+R354,Tokyo,Nhava Sheva,Bulk Cargo,Standard,3675,14,0,1484.1
+R355,Tokyo,Nhava Sheva,Bulk Cargo,Alternative,4775,22,1,1949.87
+R356,Tokyo,Nhava Sheva,General Cargo,Alternative,4637,22,1,1740.29
+R357,Guangzhou,Ningbo-Zhoushan,Refrigerated Cargo,Standard,616,2,0,585.7
+R358,Guangzhou,Ningbo-Zhoushan,Automotive,Alternative,699,4,1,594.18
+R359,Antwerp-Bruges,Mundra,Automotive,Standard,3456,13,0,1411.59
+R360,Antwerp-Bruges,Mundra,General Cargo,Alternative,3819,17,1,1643.03
+R361,Antwerp-Bruges,Mundra,Bulk Cargo,Alternative,3924,17,1,1597.94
+R362,Rotterdam,Kochi,Dangerous Goods,Standard,4288,18,0,1687.31
+R363,Shenzhen,Kochi,Dangerous Goods,Standard,2322,9,0,1129.0
+R364,Shenzhen,Kochi,General Cargo,Alternative,2859,13,1,1286.2
+R365,Shenzhen,Kochi,Dangerous Goods,Alternative,2502,12,2,1188.57
+R366,Port Klang,Kochi,Bulk Cargo,Express,1558,6,0,745.46
+R367,Port Klang,Kochi,Bulk Cargo,Alternative,1912,10,2,1133.24
+R368,Port Klang,Kochi,Refrigerated Cargo,Alternative,1880,9,1,928.52
+R369,Port Klang,Kochi,Refrigerated Cargo,Alternative,1687,8,2,1044.83
+R370,Yokohama,Hong Kong,General Cargo,Express,1592,7,0,1083.43
+R371,Yokohama,Hong Kong,General Cargo,Alternative,1910,9,1,1092.61
+R372,Mundra,Los Angeles,Electronics,Express,7548,32,0,2787.37
+R373,Antwerp-Bruges,Tuticorin,Bulk Cargo,Express,4597,19,0,1793.76
+R374,Antwerp-Bruges,Kandla,Automotive,Express,3637,15,0,1431.82
+R375,Antwerp-Bruges,Kandla,Dangerous Goods,Alternative,3972,17,1,1518.56
+R376,Yokohama,Rotterdam,General Cargo,Express,5061,22,0,1726.99
+R377,Yokohama,Rotterdam,Automotive,Alternative,6581,28,1,2306.33
+R378,Singapore,Mundra,Electronics,Standard,2487,11,0,1200.79
+R379,Singapore,Mundra,Automotive,Alternative,2889,13,1,1104.88
+R380,Singapore,Mundra,Dangerous Goods,Alternative,3102,14,2,1409.69
+R381,Singapore,Mundra,Bulk Cargo,Alternative,2683,13,2,1265.67
+R382,Kolkata,Shenzhen,Refrigerated Cargo,Standard,1445,5,0,883.01
+R383,Kolkata,Shenzhen,Bulk Cargo,Alternative,1606,8,1,858.66
+R384,Tuticorin,Kaohsiung,Bulk Cargo,Standard,2709,10,0,1194.17
+R385,Tuticorin,Kaohsiung,Refrigerated Cargo,Alternative,3162,16,1,1470.83
+R386,Tuticorin,Kaohsiung,Refrigerated Cargo,Alternative,2777,13,1,1089.97
+R387,Rotterdam,Port Klang,General Cargo,Standard,5533,22,0,1956.35
+R388,Rotterdam,Port Klang,Dangerous Goods,Alternative,7125,33,1,2368.18
+R389,Rotterdam,Port Klang,Bulk Cargo,Alternative,6962,30,1,2419.39
+R390,Rotterdam,Port Klang,Refrigerated Cargo,Alternative,6380,27,1,2161.21
+R391,Mundra,Antwerp-Bruges,Automotive,Standard,3549,15,0,1409.57
+R392,Mundra,Antwerp-Bruges,Bulk Cargo,Alternative,4292,21,1,1725.34
+R393,Hamburg,Los Angeles,Electronics,Standard,4948,19,0,1860.92
+R394,Hamburg,Los Angeles,Automotive,Alternative,5625,25,1,1924.39
+R395,Hamburg,Los Angeles,Bulk Cargo,Alternative,5493,23,1,2013.97
+R396,Los Angeles,Rotterdam,Automotive,Express,4911,18,0,1722.24
+R397,Los Angeles,Rotterdam,General Cargo,Alternative,6224,30,1,2404.12
+R398,Los Angeles,Rotterdam,Refrigerated Cargo,Alternative,5989,26,1,2349.08
+R399,Shanghai,Los Angeles,Dangerous Goods,Standard,5739,23,0,1970.99
+R400,Shanghai,Los Angeles,General Cargo,Alternative,7122,30,2,2748.49
+R401,Kolkata,Los Angeles,Dangerous Goods,Standard,7345,31,0,2779.52
+R402,Kolkata,Los Angeles,Bulk Cargo,Alternative,9156,42,1,2962.8
+R403,Kolkata,Los Angeles,Dangerous Goods,Alternative,7736,37,2,2975.44
+R404,Ningbo-Zhoushan,Shenzhen,Bulk Cargo,Standard,612,3,0,717.96
+R405,Ningbo-Zhoushan,Shenzhen,Electronics,Alternative,674,4,1,524.79
+R406,Ningbo-Zhoushan,Shenzhen,Automotive,Alternative,778,4,1,741.86
+R407,Shanghai,Antwerp-Bruges,General Cargo,Express,5013,20,0,2060.01
+R408,Shanghai,Antwerp-Bruges,General Cargo,Alternative,5965,28,2,1952.42
+R409,Shanghai,Antwerp-Bruges,Bulk Cargo,Alternative,5918,29,1,2111.25
+R410,Shanghai,Antwerp-Bruges,Refrigerated Cargo,Alternative,6264,28,1,2400.0
+R411,Chennai,Tokyo,Dangerous Goods,Standard,3502,14,0,1551.34
+R412,Chennai,Tokyo,Dangerous Goods,Alternative,4073,19,1,1506.33
+R413,Visakhapatnam,Los Angeles,Refrigerated Cargo,Express,7494,31,0,2516.46
+R414,Visakhapatnam,Los Angeles,Dangerous Goods,Alternative,9314,40,1,3532.88
+R415,Visakhapatnam,Los Angeles,Refrigerated Cargo,Alternative,9393,43,2,2973.1
+R416,Visakhapatnam,Kandla,Dangerous Goods,Express,839,4,0,679.33
+R417,Visakhapatnam,Kandla,Electronics,Alternative,927,5,2,708.22
+R418,Kaohsiung,Busan,Bulk Cargo,Standard,887,4,0,519.24
+R419,Kaohsiung,Busan,General Cargo,Alternative,959,5,1,774.37
+R420,Nhava Sheva,Singapore,Bulk Cargo,Express,2183,8,0,955.82
+R421,Nhava Sheva,Singapore,Bulk Cargo,Alternative,2361,12,1,994.33
+R422,Nhava Sheva,Singapore,Refrigerated Cargo,Alternative,2317,11,1,1073.69
+R423,Shenzhen,Los Angeles,Electronics,Standard,6545,27,0,2263.28
+R424,Shenzhen,Los Angeles,General Cargo,Alternative,6818,32,1,2380.3
+R425,Antwerp-Bruges,Visakhapatnam,Refrigerated Cargo,Express,4348,18,0,1776.42
+R426,Antwerp-Bruges,Visakhapatnam,Refrigerated Cargo,Alternative,4756,21,1,1894.53
+R427,Singapore,Kandla,Bulk Cargo,Standard,2352,10,0,1295.98
+R428,Visakhapatnam,Antwerp-Bruges,Bulk Cargo,Express,4245,16,0,1711.63
+R429,Rotterdam,Kolkata,Automotive,Express,4340,17,0,1905.54
+R430,Rotterdam,Kolkata,Refrigerated Cargo,Alternative,4605,22,1,1993.69
+R431,Rotterdam,Kolkata,Bulk Cargo,Alternative,5111,22,2,1788.29
+R432,Ningbo-Zhoushan,Long Beach,Refrigerated Cargo,Express,5999,24,0,2354.01
+R433,Ningbo-Zhoushan,Long Beach,Bulk Cargo,Alternative,6613,29,2,2518.47
+R434,Ningbo-Zhoushan,Long Beach,Automotive,Alternative,6837,33,1,2569.81
+R435,Ningbo-Zhoushan,Long Beach,General Cargo,Alternative,6319,30,1,2477.19
+R436,Hong Kong,Los Angeles,Automotive,Express,6553,25,0,2383.18
+R437,Hong Kong,Los Angeles,Dangerous Goods,Alternative,7372,32,2,2820.86
+R438,Hong Kong,Los Angeles,Automotive,Alternative,7688,33,2,2954.56
+R439,Hong Kong,Los Angeles,Automotive,Alternative,7611,32,1,2801.29
+R440,Rotterdam,Shenzhen,Electronics,Express,5148,21,0,2103.94
+R441,Rotterdam,Shenzhen,Refrigerated Cargo,Alternative,5644,26,1,2076.24
+R442,Rotterdam,Shenzhen,Automotive,Alternative,5432,24,1,2183.66
+R443,Long Beach,Hamburg,Electronics,Express,5144,21,0,1815.59
+R444,Long Beach,Hamburg,Dangerous Goods,Alternative,5812,26,1,1894.41
+R445,Long Beach,Hamburg,Refrigerated Cargo,Alternative,6358,28,2,2455.86
+R446,Long Beach,Hamburg,Electronics,Alternative,6124,27,1,2098.51
+R447,Chennai,Los Angeles,Refrigerated Cargo,Standard,7835,29,0,3022.41
+R448,Chennai,Los Angeles,Bulk Cargo,Alternative,9411,45,1,3549.58
+R449,Chennai,Los Angeles,Dangerous Goods,Alternative,9834,47,1,3658.27
+R450,Chennai,Los Angeles,Electronics,Alternative,9791,42,1,3059.98
+R451,Los Angeles,Singapore,General Cargo,Express,7967,33,0,2802.43
+R452,Los Angeles,Singapore,Bulk Cargo,Alternative,8341,39,1,2889.59
+R453,Los Angeles,Singapore,Automotive,Alternative,9017,39,1,3054.68
+R454,Los Angeles,Singapore,Electronics,Alternative,9510,42,1,3456.91
+R455,Mundra,Yokohama,Refrigerated Cargo,Standard,3766,16,0,1586.99
+R456,Mundra,Yokohama,Refrigerated Cargo,Alternative,4659,21,1,1651.97
+R457,Mundra,Yokohama,Bulk Cargo,Alternative,4283,19,1,1567.13
+R458,Yokohama,Guangzhou,Electronics,Express,1587,6,0,1025.17
+R459,Yokohama,Guangzhou,Bulk Cargo,Alternative,1865,10,1,980.42
+R460,Yokohama,Guangzhou,Refrigerated Cargo,Alternative,1767,9,1,977.24
+R461,Los Angeles,Shenzhen,General Cargo,Express,6436,26,0,2214.41
+R462,Los Angeles,Shenzhen,General Cargo,Alternative,8093,37,2,2889.66
+R463,Rotterdam,Busan,Bulk Cargo,Express,5082,19,0,1966.92
+R464,Kandla,Guangzhou,Dangerous Goods,Express,2509,10,0,1250.37
+R465,Visakhapatnam,Kolkata,Dangerous Goods,Standard,406,2,0,644.03
+R466,Visakhapatnam,Kolkata,Electronics,Alternative,476,3,2,528.93
+R467,Visakhapatnam,Kolkata,Bulk Cargo,Alternative,511,3,2,664.01
+R468,Antwerp-Bruges,Shanghai,Electronics,Express,5119,19,0,1793.3
+R469,Kandla,Long Beach,Refrigerated Cargo,Express,7369,31,0,2733.43
+R470,Kandla,Long Beach,Automotive,Alternative,8348,40,2,3013.77
+R471,Kandla,Long Beach,Bulk Cargo,Alternative,8717,38,2,3017.45
+R472,Hamburg,Tokyo,Dangerous Goods,Standard,5103,21,0,1997.03
+R473,Hamburg,Tokyo,Automotive,Alternative,5837,28,1,2203.68
+R474,Mundra,Shanghai,Dangerous Goods,Express,2834,12,0,1091.98
+R475,Mundra,Shanghai,Automotive,Alternative,3288,15,1,1411.9
+R476,Mundra,Shanghai,General Cargo,Alternative,3317,17,1,1323.96
+R477,Mundra,Shanghai,Dangerous Goods,Alternative,3042,13,2,1271.96
+R478,Kaohsiung,Port Klang,Bulk Cargo,Express,1697,7,0,922.81
+R479,Kaohsiung,Port Klang,Refrigerated Cargo,Alternative,2059,11,1,1084.0
+R480,Kaohsiung,Port Klang,Bulk Cargo,Alternative,2017,10,1,1038.48
+R481,Kaohsiung,Port Klang,Electronics,Alternative,1872,10,2,950.3
+R482,Chennai,Kochi,Automotive,Standard,305,2,0,550.41
+R483,Chennai,Kochi,Automotive,Alternative,336,2,2,599.22
+R484,Rotterdam,Shanghai,Electronics,Express,5061,19,0,1963.33
+R485,Rotterdam,Shanghai,General Cargo,Alternative,6178,27,2,2440.92
+R486,Singapore,Ningbo-Zhoushan,Bulk Cargo,Standard,2117,8,0,1096.66
+R487,Singapore,Ningbo-Zhoushan,Dangerous Goods,Alternative,2393,12,2,1256.12
+R488,Rotterdam,Long Beach,Electronics,Standard,4878,20,0,1870.59
+R489,Rotterdam,Long Beach,Dangerous Goods,Alternative,6376,30,2,2382.71
+R490,Shanghai,Kandla,Refrigerated Cargo,Express,2895,11,0,1419.68
+R491,Shanghai,Kandla,Bulk Cargo,Alternative,3541,17,2,1663.18
+R492,Port Klang,Visakhapatnam,Automotive,Standard,1400,6,0,760.06
+R493,Port Klang,Visakhapatnam,Automotive,Alternative,1820,10,2,926.8
+R494,Port Klang,Visakhapatnam,Automotive,Alternative,1730,9,1,1070.48
+R495,Visakhapatnam,Hamburg,Automotive,Express,4125,18,0,1781.16
+R496,Singapore,Busan,Dangerous Goods,Standard,2547,9,0,1164.68
+R497,Singapore,Busan,Electronics,Alternative,3112,16,1,1283.04
+R498,Busan,Kaohsiung,General Cargo,Express,889,4,0,648.13
+R499,Busan,Kaohsiung,Bulk Cargo,Alternative,1104,6,1,662.73
+R500,Busan,Kaohsiung,Automotive,Alternative,1094,6,1,862.07
+R501,Mundra,Nhava Sheva,General Cargo,Standard,650,3,0,773.00
+R502,Mundra,Nhava Sheva,General Cargo,Alternative,702,5,1,964.41
+R503,Mundra,Nhava Sheva,General Cargo,Express,618,3,0,802.82
+R504,Mundra,Nhava Sheva,General Cargo,Standard,669,4,1,996.23
+R505,Nhava Sheva,Kandla,Electronics,Standard,1802,7,0,1293.84
+R506,Nhava Sheva,Kandla,Electronics,Alternative,1946,10,1,1567.43
+R507,Nhava Sheva,Kandla,Electronics,Express,1712,5,0,1375.88
+R508,Nhava Sheva,Kandla,Electronics,Standard,1856,8,2,1801.40
+R509,Kandla,Kochi,Automotive,Standard,2954,11,0,1814.68
+R510,Kandla,Kochi,Automotive,Alternative,3190,14,1,2177.35
+R511,Kandla,Kochi,Automotive,Express,2807,9,0,1952.74
+R512,Kandla,Kochi,Automotive,Standard,3042,12,2,2410.13
+R513,Kochi,Chennai,Bulk Cargo,Standard,4756,17,0,2547.52
+R514,Kochi,Chennai,Bulk Cargo,Alternative,5136,21,1,2992.78
+R515,Kochi,Chennai,Bulk Cargo,Express,4519,15,0,2734.16
+R516,Kochi,Chennai,Bulk Cargo,Standard,4898,19,2,3220.42
+R517,Chennai,Kolkata,Refrigerated Cargo,Standard,7289,26,0,3628.38
+R518,Chennai,Kolkata,Refrigerated Cargo,Alternative,7872,30,1,4212.61
+R519,Chennai,Kolkata,Refrigerated Cargo,Express,6925,23,0,3824.84
+R520,Chennai,Kolkata,Refrigerated Cargo,Standard,7507,28,2,4460.07
+R521,Kolkata,Visakhapatnam,Dangerous Goods,Standard,923,4,0,1012.66
+R522,Kolkata,Visakhapatnam,Dangerous Goods,Alternative,996,6,1,1209.32
+R523,Kolkata,Visakhapatnam,Dangerous Goods,Express,877,3,0,1098.99
+R524,Kolkata,Visakhapatnam,Dangerous Goods,Standard,950,5,1,1256.65
+R525,Visakhapatnam,Tuticorin,General Cargo,Standard,1625,7,0,1239.50
+R526,Visakhapatnam,Tuticorin,General Cargo,Alternative,1755,9,1,1505.03
+R527,Visakhapatnam,Tuticorin,General Cargo,Express,1544,4,0,1326.55
+R528,Visakhapatnam,Tuticorin,General Cargo,Standard,1673,8,1,1538.08
+R529,Tuticorin,Singapore,Electronics,Standard,2327,9,0,1576.34
+R530,Tuticorin,Singapore,Electronics,Alternative,2513,12,1,1884.83
+R531,Tuticorin,Singapore,Electronics,Express,2211,7,0,1717.32
+R532,Tuticorin,Singapore,Electronics,Standard,2396,10,2,2091.81
+R533,Singapore,Port Klang,Automotive,Standard,3029,11,0,1882.18
+R534,Singapore,Port Klang,Automotive,Alternative,3271,14,1,2244.67
+R535,Singapore,Port Klang,Automotive,Express,2878,9,0,2016.15
+R536,Singapore,Port Klang,Automotive,Standard,3120,12,2,2478.64
+R537,Port Klang,Jebel Ali,Bulk Cargo,Standard,4454,16,0,2420.68
+R538,Port Klang,Jebel Ali,Bulk Cargo,Alternative,4810,20,1,2849.09
+R539,Port Klang,Jebel Ali,Bulk Cargo,Express,4232,14,0,2595.51
+R540,Port Klang,Jebel Ali,Bulk Cargo,Standard,4587,18,2,3068.93
+R541,Jebel Ali,Hong Kong,Refrigerated Cargo,Standard,5879,21,0,3063.18
+R542,Jebel Ali,Hong Kong,Refrigerated Cargo,Alternative,6349,25,1,3571.57
+R543,Jebel Ali,Hong Kong,Refrigerated Cargo,Express,5585,18,0,3240.95
+R544,Jebel Ali,Hong Kong,Refrigerated Cargo,Standard,6055,23,2,3780.34
+R545,Hong Kong,Shanghai,Dangerous Goods,Standard,7304,26,0,3634.68
+R546,Hong Kong,Shanghai,Dangerous Goods,Alternative,7888,30,1,4222.13
+R547,Hong Kong,Shanghai,Dangerous Goods,Express,6939,23,0,3833.58
+R548,Hong Kong,Shanghai,Dangerous Goods,Standard,7523,28,2,4474.03
+R549,Shanghai,Ningbo-Zhoushan,General Cargo,Standard,1121,5,0,1017.82
+R550,Shanghai,Ningbo-Zhoushan,General Cargo,Alternative,1209,7,1,1210.06
+R551,Shanghai,Ningbo-Zhoushan,General Cargo,Express,1065,3,0,1105.30
+R552,Shanghai,Ningbo-Zhoushan,General Cargo,Standard,1154,6,1,1258.54
+R553,Ningbo-Zhoushan,Shenzhen,Electronics,Standard,1823,7,0,1348.66
+R554,Ningbo-Zhoushan,Shenzhen,Electronics,Alternative,1968,10,1,1620.61
+R555,Ningbo-Zhoushan,Shenzhen,Electronics,Express,1732,5,0,1428.56
+R556,Ningbo-Zhoushan,Shenzhen,Electronics,Standard,1877,8,2,1853.51
+R557,Shenzhen,Guangzhou,Automotive,Standard,2525,10,0,1680.50
+R558,Shenzhen,Guangzhou,Automotive,Alternative,2727,12,1,1991.78
+R559,Shenzhen,Guangzhou,Automotive,Express,2399,7,0,1816.05
+R560,Shenzhen,Guangzhou,Automotive,Standard,2600,11,2,2193.33
+R561,Guangzhou,Busan,Bulk Cargo,Standard,3371,13,0,2034.02
+R562,Guangzhou,Busan,Bulk Cargo,Alternative,3640,16,1,2412.40
+R563,Guangzhou,Busan,Bulk Cargo,Express,3203,10,0,2180.78
+R564,Guangzhou,Busan,Bulk Cargo,Standard,3472,14,2,2622.16
+R565,Busan,Kaohsiung,Refrigerated Cargo,Standard,4820,18,0,2709.40
+R566,Busan,Kaohsiung,Refrigerated Cargo,Alternative,5205,21,1,3149.10
+R567,Busan,Kaohsiung,Refrigerated Cargo,Express,4579,15,0,2884.80
+R568,Busan,Kaohsiung,Refrigerated Cargo,Standard,4964,19,2,3369.50
+R569,Kaohsiung,Tokyo,Dangerous Goods,Standard,6095,22,0,3196.90
+R570,Kaohsiung,Tokyo,Dangerous Goods,Alternative,6582,26,1,3722.84
+R571,Kaohsiung,Tokyo,Dangerous Goods,Express,5791,19,0,3374.78
+R572,Kaohsiung,Tokyo,Dangerous Goods,Standard,6277,24,2,3937.72
+R573,Tokyo,Yokohama,General Cargo,Standard,7344,26,0,3738.08
+R574,Tokyo,Yokohama,General Cargo,Alternative,7931,30,1,4327.17
+R575,Tokyo,Yokohama,General Cargo,Express,6977,23,0,3932.26
+R576,Tokyo,Yokohama,General Cargo,Standard,7564,28,2,4582.35
+R577,Yokohama,Rotterdam,Electronics,Standard,8567,31,0,4639.14
+R578,Yokohama,Rotterdam,Electronics,Alternative,9252,35,1,5321.09
+R579,Yokohama,Rotterdam,Electronics,Express,8139,27,0,4904.04
+R580,Yokohama,Rotterdam,Electronics,Standard,8824,32,2,5628.99
+R581,Rotterdam,Hamburg,Automotive,Standard,1002,4,0,1023.84
+R582,Rotterdam,Hamburg,Automotive,Alternative,1082,7,1,1227.87
+R583,Rotterdam,Hamburg,Automotive,Express,952,3,0,1110.90
+R584,Rotterdam,Hamburg,Automotive,Standard,1032,6,1,1276.93
+R585,Hamburg,Antwerp-Bruges,Bulk Cargo,Standard,1789,7,0,1448.38
+R586,Hamburg,Antwerp-Bruges,Bulk Cargo,Alternative,1932,10,1,1725.44
+R587,Hamburg,Antwerp-Bruges,Bulk Cargo,Express,1700,5,0,1528.50
+R588,Hamburg,Antwerp-Bruges,Bulk Cargo,Standard,1842,8,2,1959.56
+R589,Antwerp-Bruges,Los Angeles,Refrigerated Cargo,Standard,2675,10,0,1878.50
+R590,Antwerp-Bruges,Los Angeles,Refrigerated Cargo,Alternative,2889,13,1,2195.38
+R591,Antwerp-Bruges,Los Angeles,Refrigerated Cargo,Express,2542,8,0,2013.26
+R592,Antwerp-Bruges,Los Angeles,Refrigerated Cargo,Standard,2755,11,2,2431.14
+R593,Los Angeles,Long Beach,Dangerous Goods,Standard,3890,14,0,2473.80
+R594,Los Angeles,Long Beach,Dangerous Goods,Alternative,4201,17,1,2842.12
+R595,Los Angeles,Long Beach,Dangerous Goods,Express,3696,12,0,2667.44
+R596,Los Angeles,Long Beach,Dangerous Goods,Standard,4006,16,2,3097.76
+R597,Long Beach,Mundra,General Cargo,Standard,5068,18,0,3063.56
+R598,Long Beach,Mundra,General Cargo,Alternative,5473,22,1,3527.26
+R599,Long Beach,Mundra,General Cargo,Express,4815,16,0,3282.96
+R600,Long Beach,Mundra,General Cargo,Standard,5220,20,2,3810.66
+R601,Mundra,Kochi,Electronics,Standard,6174,22,0,3454.08
+R602,Mundra,Kochi,Electronics,Alternative,6667,26,1,3972.89
+R603,Mundra,Kochi,Electronics,Express,5866,19,0,3621.70
+R604,Mundra,Kochi,Electronics,Standard,6359,24,2,4184.51
+R605,Nhava Sheva,Chennai,Automotive,Standard,7249,26,0,3786.58
+R606,Nhava Sheva,Chennai,Automotive,Alternative,7828,30,1,4365.35
+R607,Nhava Sheva,Chennai,Automotive,Express,6887,23,0,3986.12
+R608,Nhava Sheva,Chennai,Automotive,Standard,7466,28,2,4622.89
+R609,Kandla,Kolkata,Bulk Cargo,Standard,8324,30,0,4071.08
+R610,Kandla,Kolkata,Bulk Cargo,Alternative,8989,34,1,4735.16
+R611,Kandla,Kolkata,Bulk Cargo,Express,7908,26,0,4277.24
+R612,Kandla,Kolkata,Bulk Cargo,Standard,8573,32,2,5003.32
+R613,Kochi,Visakhapatnam,Refrigerated Cargo,Standard,9461,34,0,4658.62
+R614,Kochi,Visakhapatnam,Refrigerated Cargo,Alternative,10217,38,1,5415.29
+R615,Kochi,Visakhapatnam,Refrigerated Cargo,Express,8988,30,0,4882.96
+R616,Kochi,Visakhapatnam,Refrigerated Cargo,Standard,9744,36,2,5701.63
+R617,Chennai,Tuticorin,Dangerous Goods,Standard,1134,5,0,1087.28
+R618,Chennai,Tuticorin,Dangerous Goods,Alternative,1224,7,1,1288.76
+R619,Chennai,Tuticorin,Dangerous Goods,Express,1078,3,0,1173.24
+R620,Chennai,Tuticorin,Dangerous Goods,Standard,1168,6,1,1344.72
+R621,Kolkata,Singapore,General Cargo,Standard,1989,8,0,1450.38
+R622,Kolkata,Singapore,General Cargo,Alternative,2148,10,1,1739.28
+R623,Kolkata,Singapore,General Cargo,Express,1890,6,0,1530.18
+R624,Kolkata,Singapore,General Cargo,Standard,2048,9,2,1872.08
+R625,Visakhapatnam,Port Klang,Electronics,Standard,2834,11,0,1777.28
+R626,Visakhapatnam,Port Klang,Electronics,Alternative,3060,14,1,2113.20
+R627,Visakhapatnam,Port Klang,Electronics,Express,2693,8,0,1912.12
+R628,Visakhapatnam,Port Klang,Electronics,Standard,2919,12,2,2321.04
+R629,Tuticorin,Jebel Ali,Automotive,Standard,3718,14,0,2261.56
+R630,Tuticorin,Jebel Ali,Automotive,Alternative,4015,17,1,2650.48
+R631,Tuticorin,Jebel Ali,Automotive,Express,3533,11,0,2428.40
+R632,Tuticorin,Jebel Ali,Automotive,Standard,3829,15,2,2871.32
+R633,Singapore,Hong Kong,Bulk Cargo,Standard,4529,17,0,2675.18
+R634,Singapore,Hong Kong,Bulk Cargo,Alternative,4891,20,1,3117.82
+R635,Singapore,Hong Kong,Bulk Cargo,Express,4303,14,0,2857.46
+R636,Singapore,Hong Kong,Bulk Cargo,Standard,4665,18,2,3354.10
+R637,Port Klang,Shanghai,Refrigerated Cargo,Standard,5484,20,0,3028.28
+R638,Port Klang,Shanghai,Refrigerated Cargo,Alternative,5922,23,1,3520.91
+R639,Port Klang,Shanghai,Refrigerated Cargo,Express,5209,17,0,3245.54
+R640,Port Klang,Shanghai,Refrigerated Cargo,Standard,5648,21,2,3773.17
+R641,Jebel Ali,Ningbo-Zhoushan,Dangerous Goods,Standard,6367,23,0,3421.14
+R642,Jebel Ali,Ningbo-Zhoushan,Dangerous Goods,Alternative,6876,27,1,3953.33
+R643,Jebel Ali,Ningbo-Zhoushan,Dangerous Goods,Express,6049,20,0,3578.52
+R644,Jebel Ali,Ningbo-Zhoushan,Dangerous Goods,Standard,6558,25,2,4156.71
+R645,Hong Kong,Shenzhen,General Cargo,Standard,7321,26,0,3818.82
+R646,Hong Kong,Shenzhen,General Cargo,Alternative,7906,30,1,4402.17
+R647,Hong Kong,Shenzhen,General Cargo,Express,6955,23,0,3993.52
+R648,Hong Kong,Shenzhen,General Cargo,Standard,7540,28,2,4654.87
+R649,Shanghai,Guangzhou,Electronics,Standard,8428,30,0,4298.76
+R650,Shanghai,Guangzhou,Electronics,Alternative,9102,34,1,4974.94
+R651,Shanghai,Guangzhou,Electronics,Express,8017,27,0,4508.12
+R652,Shanghai,Guangzhou,Electronics,Standard,8691,32,2,5246.30
+R653,Ningbo-Zhoushan,Busan,Automotive,Standard,9497,34,0,4680.74
+R654,Ningbo-Zhoushan,Busan,Automotive,Alternative,10256,38,1,5439.13
+R655,Ningbo-Zhoushan,Busan,Automotive,Express,9022,30,0,4902.52
+R656,Ningbo-Zhoushan,Busan,Automotive,Standard,9781,36,2,5724.91
+R657,Shenzhen,Kaohsiung,Bulk Cargo,Standard,11456,41,0,5551.52
+R658,Shenzhen,Kaohsiung,Bulk Cargo,Alternative,12372,46,1,6467.62
+R659,Shenzhen,Kaohsiung,Bulk Cargo,Express,10868,36,0,5773.72
+R660,Shenzhen,Kaohsiung,Bulk Cargo,Standard,11799,43,2,6534.82
+R661,Guangzhou,Tokyo,Refrigerated Cargo,Standard,1284,5,0,1125.28
+R662,Guangzhou,Tokyo,Refrigerated Cargo,Alternative,1386,8,1,1343.76
+R663,Guangzhou,Tokyo,Refrigerated Cargo,Express,1220,3,0,1207.24
+R664,Guangzhou,Tokyo,Refrigerated Cargo,Standard,1322,7,1,1412.72
+R665,Busan,Yokohama,Dangerous Goods,Standard,2167,8,0,1497.14
+R666,Busan,Yokohama,Dangerous Goods,Alternative,2340,11,1,1796.28
+R667,Busan,Yokohama,Dangerous Goods,Express,2059,6,0,1582.42
+R668,Busan,Yokohama,Dangerous Goods,Standard,2232,10,2,1926.56
+R669,Kaohsiung,Rotterdam,General Cargo,Standard,3054,12,0,1942.68
+R670,Kaohsiung,Rotterdam,General Cargo,Alternative,3298,14,1,2301.16
+R671,Kaohsiung,Rotterdam,General Cargo,Express,2896,9,0,2073.64
+R672,Kaohsiung,Rotterdam,General Cargo,Standard,3139,13,2,2502.12
+R673,Tokyo,Hamburg,Electronics,Standard,3956,15,0,2507.52
+R674,Tokyo,Hamburg,Electronics,Alternative,4272,18,1,2908.16
+R675,Tokyo,Hamburg,Electronics,Express,3758,12,0,2708.80
+R676,Tokyo,Hamburg,Electronics,Standard,4075,16,2,3172.44
+R677,Yokohama,Antwerp-Bruges,Automotive,Standard,4817,18,0,2947.14
+R678,Yokohama,Antwerp-Bruges,Automotive,Alternative,5202,21,1,3393.85
+R679,Yokohama,Antwerp-Bruges,Automotive,Express,4576,15,0,3145.56
+R680,Yokohama,Antwerp-Bruges,Automotive,Standard,4961,19,2,3649.27
+R681,Rotterdam,Los Angeles,Bulk Cargo,Standard,5678,21,0,3224.76
+R682,Rotterdam,Los Angeles,Bulk Cargo,Alternative,6132,24,1,3729.94
+R683,Rotterdam,Los Angeles,Bulk Cargo,Express,5394,18,0,3448.12
+R684,Rotterdam,Los Angeles,Bulk Cargo,Standard,5848,22,2,3997.30
+R685,Hamburg,Long Beach,Refrigerated Cargo,Standard,6534,24,0,3629.28
+R686,Hamburg,Long Beach,Refrigerated Cargo,Alternative,7056,27,1,4187.02
+R687,Hamburg,Long Beach,Refrigerated Cargo,Express,6208,20,0,3883.76
+R688,Hamburg,Long Beach,Refrigerated Cargo,Standard,6730,25,2,4472.50
+R689,Antwerp-Bruges,Mundra,Dangerous Goods,Standard,7423,27,0,4006.66
+R690,Antwerp-Bruges,Mundra,Dangerous Goods,Alternative,8016,31,1,4599.12
+R691,Antwerp-Bruges,Mundra,Dangerous Goods,Express,7052,23,0,4182.58
+R692,Antwerp-Bruges,Mundra,Dangerous Goods,Standard,7646,28,2,4855.04
+R693,Los Angeles,Shanghai,General Cargo,Standard,8217,30,0,4348.14
+R694,Los Angeles,Shanghai,General Cargo,Alternative,8874,34,1,5005.66
+R695,Los Angeles,Shanghai,General Cargo,Express,7806,26,0,4550.18
+R696,Los Angeles,Shanghai,General Cargo,Standard,8458,31,2,5183.70
+R697,Long Beach,Tokyo,Electronics,Standard,2967,11,0,1894.14
+R698,Long Beach,Tokyo,Electronics,Alternative,3204,14,1,2250.82
+R699,Long Beach,Tokyo,Electronics,Express,2819,9,0,2029.31
+R700,Long Beach,Tokyo,Electronics,Standard,3056,13,2,2542.40
